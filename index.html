@@ -74,6 +74,19 @@
     margin: 0 auto;
     padding: 28px 18px 60px;
   }
+  .latest-quiz-link {
+    display: block;
+    margin-bottom: 14px;
+    color: var(--accent);
+    font-size: 13px;
+    font-weight: 700;
+    text-align: right;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .latest-quiz-link:hover {
+    text-decoration-thickness: 2px;
+  }
   header.top {
     display: flex;
     align-items: baseline;
@@ -309,7 +322,10 @@
 </style>
 </head>
 <body>
-<div class="wrap" id="app"></div>
+<div class="wrap">
+  <a class="latest-quiz-link" href="https://atsepmcq.github.io/Practice-testv2/index.html">Try the latest quiz</a>
+  <div id="app"></div>
+</div>
 
 <script>
 (function(){
