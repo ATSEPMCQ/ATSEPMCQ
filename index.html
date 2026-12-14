@@ -74,13 +74,27 @@
     margin: 0 auto;
     padding: 28px 18px 60px;
   }
-  .latest-quiz-link {
-    display: block;
+  .latest-quiz-banner {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
     margin-bottom: 14px;
+  }
+  .updated-bank-label {
+    background: var(--accent-soft);
+    border: 1px solid var(--accent);
+    border-radius: 999px;
+    color: var(--accent);
+    font-family: var(--mono);
+    font-size: 10px;
+    font-weight: 700;
+    padding: 4px 8px;
+  }
+  .latest-quiz-link {
     color: var(--accent);
     font-size: 13px;
     font-weight: 700;
-    text-align: right;
     text-decoration: underline;
     text-underline-offset: 3px;
   }
@@ -323,7 +337,10 @@
 </head>
 <body>
 <div class="wrap">
-  <a class="latest-quiz-link" href="https://atsepmcq.github.io/Practice-testv2/index.html">Try the latest quiz</a>
+  <div class="latest-quiz-banner">
+    <span class="updated-bank-label">Updated question bank</span>
+    <a class="latest-quiz-link" href="https://atsepmcq.github.io/Practice-testv2/index.html">Try the latest quiz</a>
+  </div>
   <div id="app"></div>
 </div>
 
